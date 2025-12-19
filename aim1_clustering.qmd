@@ -1,0 +1,13 @@
+---
+title: "Spatio-Temporal COVID-19 Hospitalization"
+author: "Yinjiao Ma"
+format: html
+editor: visual
+---
+
+
+```{r}
+if(require(pacman)==FALSE) install.packages("pacman") 
+pacman::p_load(dplyr, tidyr)
+
+```
